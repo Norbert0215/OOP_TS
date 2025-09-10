@@ -1,0 +1,8 @@
+4 OOP elv:
+-egyégbe zárás(encapsulation) az egyed(objektum) egységbe fogja (a classon keresztül) a képességeit(metódusait) és a tulajdonságait(attribútumait,adatmezőit)  (private,public,protected)
+
+-absztrakció
+
+- öröklődés (inheritance) egy adott osztály minden képességét és tulajdonságát átveheti (örökölheti) egy az adott osztályból (extends kulcsszóval) lérehozott gyermek vagy leszármazott osztály (protected)
+
+-polimorfizmus(sokalakúság) (polymorphism) a leszármazott osztály az ősosztály egyes metódusait azonos névvel,de más űködési logikával felülírhatja (overrite).A visszatérési tipusnak maradnia kell
